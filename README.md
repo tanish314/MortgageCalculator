@@ -42,10 +42,7 @@ Frontend:
 - HTML5
 - CSS3
 - JavaScript
-- Chart.js
 
 Backend:
-- Node.js
-- Express.js
 - Python
 - Flask
